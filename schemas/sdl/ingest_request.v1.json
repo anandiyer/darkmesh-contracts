@@ -1,0 +1,15 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://darkmesh.dev/schemas/sdl/ingest_request.v1.json",
+  "type": "object",
+  "required": ["dataset", "records"],
+  "properties": {
+    "dataset": {"type": "string"},
+    "records": {
+      "type": "array",
+      "items": {"type": "object", "additionalProperties": true}
+    }
+  },
+  "additionalProperties": false
+}

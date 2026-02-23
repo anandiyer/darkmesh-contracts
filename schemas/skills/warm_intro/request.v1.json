@@ -1,0 +1,27 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://darkmesh.dev/schemas/skills/warm_intro/request.v1.json",
+  "type": "object",
+  "required": ["template", "target"],
+  "properties": {
+    "template": {"const": "warm_intro_v1"},
+    "target": {
+      "type": "object",
+      "properties": {
+        "company": {"type": "string"},
+        "role": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "constraints": {
+      "type": "object",
+      "properties": {
+        "max_candidates": {"type": "integer", "minimum": 1, "maximum": 10},
+        "min_strength": {"type": "number", "minimum": 0, "maximum": 1}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

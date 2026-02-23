@@ -1,0 +1,24 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://darkmesh.dev/schemas/relay/nodes_response.v1.json",
+  "type": "object",
+  "required": ["nodes"],
+  "properties": {
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["node_id", "url", "capabilities", "last_seen"],
+        "properties": {
+          "node_id": {"type": "string"},
+          "url": {"type": "string"},
+          "capabilities": {"type": "array", "items": {"type": "string"}},
+          "last_seen": {"type": "number"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

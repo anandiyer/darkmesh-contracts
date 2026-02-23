@@ -1,0 +1,13 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://darkmesh.dev/schemas/relay/health_response.v1.json",
+  "type": "object",
+  "required": ["status", "nodes", "posts"],
+  "properties": {
+    "status": {"type": "string"},
+    "nodes": {"type": "integer", "minimum": 0},
+    "posts": {"type": "integer", "minimum": 0}
+  },
+  "additionalProperties": true
+}
